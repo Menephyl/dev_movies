@@ -67,7 +67,6 @@ function Detail() {
                             <p>{movie.overview}</p>
                             <Credits credits={movieCredits}>Créditos</Credits>
                         </Info>
-                        <div>Detalhe</div>
                     </Container>
                     <ContainerMovies>
                         {Array.isArray(movieVideos) && movieVideos.map((video) => (

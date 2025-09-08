@@ -4,7 +4,6 @@ import styled from "styled-components";
 
 
 export const Background = styled.div`
-   
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -13,7 +12,6 @@ export const Background = styled.div`
 `;
 
 export const Container = styled.div`
-
      display: flex;
     flex-direction: column;
     position: relative;
@@ -26,6 +24,16 @@ export const Container = styled.div`
     justify-content: flex-start; /* Alinha os itens ao topo */
     gap: 1rem;
  
+
+ @media (max-width:600px){
+    display: flex;
+    position: relative;
+    gap: 5px;
+  margin-left:9.5rem;
+  align-items: center;
+  justify-content: center;
+
+ }
 `;
 
 

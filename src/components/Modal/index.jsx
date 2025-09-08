@@ -6,14 +6,14 @@ function Modal({ movieId,setShowModal }) {
 
     const [movie, setMovie] = useState()
     useEffect(() => {
-        async function getMovies() {
+        async function fecthMovies() {
           
             setMovie(await getMovieVideos(movieId))
 
         }
 
 
-        getMovies()
+        fecthMovies()
     }, []
     )
 
@@ -28,7 +28,7 @@ function Modal({ movieId,setShowModal }) {
                         title='Youtube Video Player'
                         height='31.25rem'
                         width='100%'
-
+                        
                     >
                     </iframe>
                     </Container>

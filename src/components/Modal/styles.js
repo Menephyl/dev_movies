@@ -3,7 +3,7 @@ import styled from "styled-components";
 
 export const Background = styled.div`
 
-height: 100vh;
+min-height: 100vh;
 width: 100vw;
 z-index: 999;
 background-color: rgba(0,0,0, 0.7);
@@ -11,8 +11,16 @@ position: absolute;
 display: flex;
 align-items: center;
 justify-content: center;
-
-
+@media (max-width:600px){
+  min-height: 100vh;
+width: 100vw;
+z-index: 999;
+background-color: rgba(0,0,0, 0.7);
+position: absolute;
+display: flex;
+align-items: center;
+justify-content: center;
+}
 `
 export const Container = styled.div`
 display: flex;
@@ -23,15 +31,30 @@ justify-content:center;
 align-items:center;
 position: fixed;
 padding: 3.125rem;
-max-width: 1200px;
+max-width: 75rem;
 border-radius:1rem;
 
+@media (max-width:600px){
+max-width: 200px;
+height: 200px;
+padding: 20px;
+max-width: 600px;
+border-radius: 20px;
+
+}
 
 iframe{
 border: none;
  width: 100%;
 height: 100%; 
 display: flex;
+
+@media (max-width:600px){
+  display: flex;
+   width: 400px;
+height: 200px; 
+padding: 20px;
+}
 }
 `
 
@@ -52,7 +75,14 @@ export const CloseButton = styled.button`
   text-align: center;
   font-weight:500;
 
-
+@media (max-width:600px){
+  display: flex;
+ position: fixed;
+left: 23%;
+top:12%;
+ border: red;
+  font-size: 1.5rem;
+}
   AiFillCloseCircle{
     width: 100%;
     height: 100%;
@@ -61,7 +91,7 @@ export const CloseButton = styled.button`
   &:hover {
     color: #ff0000ff; 
  
-  height: 1.5rem;/* Darker on hover */  
+  height: 2.5rem;/* Darker on hover */  
   } 
 `
 

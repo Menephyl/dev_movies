@@ -1,6 +1,7 @@
-import styled, {keyframes} from 'styled-components'
+import styled, { keyframes } from 'styled-components'
 
 
+// ( max-height:400px) responsivo ao mudar  altura 
 
 
 const scale = keyframes`
@@ -13,16 +14,16 @@ from{
 export const Background = styled.div`
 
 background-image: url(${props => props.img});
-height: 100vh;
+min-height: 100vh;
 background-position: center;
 background-size:cover;
 display: flex;
 align-items: center;
 justify-content: center;
 
-@media (max-width:600px) {
+@media (max-width:600px ) {
   background-image: url(${props => props.img});
-height: 100vh;
+height: 100%;
 background-position: center;
 background-size:cover;
 display: flex;
@@ -60,6 +61,7 @@ align-items: center;
    flex-direction:column-reverse;
    justify-content: space-around;
    align-items: center;
+   margin-left: 200px;
 }
 `
 
@@ -70,6 +72,7 @@ export const Info = styled.div`
  @media (max-width:600px) {
    padding: 5px;
    width: 100%;
+   margin-right:2.2rem;
 
 
  }
@@ -78,10 +81,16 @@ export const Info = styled.div`
     text-align: center;
     font-weight: 700;
     color: #ffffff;
-     @media (max-width:600px) {
-   font-size:2rem;
+    
+@media (max-width:600px) {
+   display: flex;
+   left: 5rem;
+   position: absolute;
+   font-size:1.5rem;
+   margin-bottom:2rem;
    padding: 5px;
    width: 100%;
+
  }
  }
  p{
@@ -90,18 +99,18 @@ export const Info = styled.div`
     color: #fff;
     margin-top: 1.8rem;
     margin-bottom:1.5rem;
-    background-color: black;
-
+    
  @media (max-width:600px) { 
    justify-content: flex-start;
    align-content:center;
    text-align: justify;
-   margin-left:-rem;
-    width: 90vw;
+    background-color: black;
+   width: 90vw;
   font-size:12px;
   font-weight:400;
-  margin-top:1rem;
+  margin-top:2rem;
   margin-bottom:10px;
+  margin-right:100px;
   padding: 5px;
    animation: ${scale} 0.7s linear;
     font-style:italic;
@@ -138,6 +147,7 @@ margin-top:5rem;
    align-items: center;
   z-index: 98;
    width: 100%;
+   margin-right:12.5rem;
 
    
 
@@ -154,6 +164,8 @@ gap: 1.2rem;
    justify-content: center;
    align-items: center;
    gap: 5px;
+   margin-right:12.5rem;
+
  }
  
  `

@@ -63,7 +63,7 @@ export async function getMovieVideos(movieId) {
     } = await api.get(`/movie/${movieId}/videos`)
 
 
-    return results
+    return results[0]
 }
 
 

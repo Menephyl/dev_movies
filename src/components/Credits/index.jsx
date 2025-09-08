@@ -12,7 +12,6 @@ Créditos
   </Title>
   {credits &&
   (
-
     <Container>
 {credits.slice(0,5).map(
   artist => (
