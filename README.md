@@ -34,6 +34,10 @@ Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.t
 
 
 ---
+## 📱 Responsividade
+O site foi totalmente adaptado para funcionar bem em dispositivos móveis, especialmente em telas com largura de até 600px. Todos os componentes — incluindo cards, sliders, botões e seções — foram ajustados com media queries e medidas relativas para garantir uma experiência fluida e confortável em celulares e tablets.
+
+Além disso, foi adicionada uma nova seção com carrossel automático, que desliza os conteúdos horizontalmente sem necessidade de interação do usuário, oferecendo uma navegação mais dinâmica e visual.
 
 ## 📁 Estrutura de Pastas
 
