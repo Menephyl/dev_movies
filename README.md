@@ -5,7 +5,7 @@ Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.t
 ---
 
 ## 🚀 Funcionalidades
-
+-Listagem de filmes, séries e animes por categoria
 - Exibição de destaque com imagem de fundo e sinopse
 - Botões dinâmicos para ver trailer ou detalhes do filme
 - Modal com vídeo incorporado
@@ -14,6 +14,8 @@ Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.t
 - Estilização com styled-components
 - Consumo de múltiplas APIs com Axios
 - Organização modular de componentes
+- Scroll automático e animações leves para os animes
+
 
 ---
 
@@ -27,6 +29,9 @@ Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.t
 - **TMDB API** como fonte de dados
 - **ESLint + Prettier** para padronização de código
 - **Yarn** com aliases para organização de imports
+-**AniList API**  para nova aba animes
+- **Vercel** para hospedá-lo em https://dev-movies-three.vercel.app/
+
 
 ---
 
@@ -62,8 +67,6 @@ bash
 yarn dev
 Acesse no navegador:
 
-Código
-http://localhost:5173
 🌐 Deploy
 A aplicação está hospedada no Vercel: 🔗 dev-movies.vercel.app
 
