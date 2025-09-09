@@ -2,6 +2,8 @@
 
 Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.themoviedb.org/) para exibir filmes e séries em destaque. O usuário pode visualizar detalhes, assistir trailers e navegar por categorias como Top Filmes, Séries Populares e Lançamentos.
 
+
+Além disso, foi implementada uma aba exclusiva para animes, que consome dados da AniList API via GraphQL. Nessa seção, o usuário pode explorar animes em cartaz, populares e melhor avaliados, exibidos em carrosséis automáticos com navegação fluida e responsiva.
 ---
 
 ## 🚀 Funcionalidades
@@ -27,6 +29,8 @@ Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.t
 - **Axios** para requisições HTTP
 - **Vite** como bundler
 - **TMDB API** como fonte de dados
+
+
 - **ESLint + Prettier** para padronização de código
 - **Yarn** com aliases para organização de imports
 -**AniList API**  para nova aba animes
@@ -72,7 +76,7 @@ yarn dev
 Acesse no navegador:
 
 🌐 Deploy
-A aplicação está hospedada no Vercel: 🔗 dev-movies.vercel.app
+A aplicação está hospedada no Vercel: 🔗 https://dev-movies-three.vercel.app/
 
 📚 Aprendizados
 Este projeto faz parte do meu desafio #100DaysOfCode e representa meu progresso como desenvolvedor front-end. Aqui aprendi:
