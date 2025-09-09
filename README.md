@@ -1,9 +1,12 @@
 # 🎬 DEV-MOVIES
-
 Aplicação web desenvolvida com React que consome a API da [TMDB](https://www.themoviedb.org/) para exibir filmes e séries em destaque. O usuário pode visualizar detalhes, assistir trailers e navegar por categorias como Top Filmes, Séries Populares e Lançamentos.
+<img width="4096" height="2560" alt="Laptop_6e95f42f-3ee4-474e-ae3c-8ae1fa5a7b04" src="https://github.com/user-attachments/assets/81848b6f-9b7a-495d-90fb-c63fafa44836" />
 
 
 Além disso, foi implementada uma aba exclusiva para animes, que consome dados da AniList API via GraphQL. Nessa seção, o usuário pode explorar animes em cartaz, populares e melhor avaliados, exibidos em carrosséis automáticos com navegação fluida e responsiva.
+
+
+
 ---
 
 ## 🚀 Funcionalidades
@@ -35,6 +38,9 @@ Além disso, foi implementada uma aba exclusiva para animes, que consome dados d
 - **Yarn** com aliases para organização de imports
 -**AniList API**  para nova aba animes
 - **Vercel** para hospedá-lo em https://dev-movies-three.vercel.app/
+---
+
+<img width="480" height="880" alt="Mobile_966b1c4f-1659-4d18-b524-2dd6c33ef023" margin-left="50%" src="https://github.com/user-attachments/assets/afb477db-c16b-4414-8bb3-a82a0ebe93d1" />
 
 
 ---
